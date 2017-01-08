@@ -36,11 +36,11 @@ It means the CitEcCyr system is configured to work with RePEc model of papers’
 
 ##4. HOW THE SYSTEM SHOULD WORK
 
-CitEcCyr system creates citation relationships by processing Russian language research papers from common research information space provided by RePEc and Socionet services. Figure 1 presents data flows of such papers' processing process. 
+CitEcCyr system creates citation relationships by processing Russian language research papers from common research information space provided by RePEc and Socionet services. Figure 1 presents general data flows of such papers' processing process. 
 
 ![Figure 1. Data flow diagram](https://github.com/sparinov/CitEcCyr/blob/master/CitEcCyr-flow-diagram-JMB-2016.png)
 
-A diagram of main stages of data processing and related workflows of the CitEcCyr system is presented on Fig. 2.
+More detailed diagram of main stages of data processing and related workflows of the CitEcCyr system is presented on Fig. 2.
 
 The CitEcCyr system (column «B» at Fig. 2) is interacting with the CitEc system (column «C» at Fig. 2) and also with some number of services of common research information space (column «A» at Fig.2). 
 
