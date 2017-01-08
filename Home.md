@@ -66,7 +66,7 @@ b) we have to go to better understanding of how our work is related with the res
 
 * in principle, we can propose scholarly commons like: 
 
-+ authors of research paper have rights to know about usage of his/her papers, including who/when used/cited it, what part of the paper was used, for what purposes;
+  - authors of research paper have rights to know about usage of his/her papers, including who/when used/cited it, what part of the paper was used, for what purposes;
 
-+ authors have rights to publicly react on using their papers, etc.
+  - authors have rights to publicly react on using their papers, etc.
 
