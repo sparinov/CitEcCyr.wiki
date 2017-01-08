@@ -1,6 +1,6 @@
 AIMS AND A CONCEPT
 
-1. ABOUT THE PROJECT
+#1. ABOUT THE PROJECT
 
 The CitEcCyr project has to run: a) a public service to process available research papers to build/update open citation linkages dataset; and b) a pilot version of open scholarly infrastructure, which has following more or less innovative/original features for a field of the citation data processing:
 
@@ -17,13 +17,13 @@ Two nodes of this infrastructure - CitEc and CitEcCyr - are distributed by a spe
 5) Public control. Readers of papers will see how authors used enrichment facilities to increase their number of citations.
 Public will be able to react on wrong authors behaviour.
 
-2. BACKGROUND
+#2. BACKGROUND
 
 As a background we are using already available data and services provided by RePEc (http://repec.org/, collecting papers metadata), CitEc (http://citec.repec.org/, creating citation linkages dataset for papers from RePEc and its visualisation), RePEc Author Service (https://authors.repec.org/, authors credentials and relations with their papers) and some services at Sociorepec (https://sociorepec.org/) and Socionet (https://socionet.ru/).
 
 CitEcCyr system is using the CitEc architecture as a prototype and also some its software modules. However, CitEc cannot process papers in Russian language. 
 
-3. COMMON RESEARCH INFORMATION SPACE
+#3. COMMON RESEARCH INFORMATION SPACE
 
 Common research information space (ComRIS) is defined as: 
 
@@ -36,7 +36,7 @@ It means the CitEcCyr system is configured to work with RePEc model of papers’
 
 CitEcCyr system creates citation relationships by processing Russian language research papers from common research information space provided by RePEc and Socionet infrastructures.
 
-4. HOW THE SYSTEM SHOULD WORK
+#4. HOW THE SYSTEM SHOULD WORK
 
 
 ![Data flow diagram](https://github.com/sparinov/CitEcCyr/blob/master/CitEcCyr-flow-diagram-JMB-2016.png)
