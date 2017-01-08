@@ -53,7 +53,9 @@ Since we intend to create a fragment of open scholarly infrastructure we recogni
 a) we have to go to an agreement on
 
    - how different systems of processing citation data coordinate their input flow of research papers 
-     -- how to exclude duplication between them in processing of research papers, 
+
+     -- how to exclude duplication between them in processing of research papers;
+
      -- how to control and manage a covering of all available research papers, etc.;
 
   - how new systems can join this infrastructure and how they can specialise;
@@ -63,5 +65,7 @@ a) we have to go to an agreement on
 b) we have to go to better understanding of how our work is related with the research community initiatives like scholarly commons 
 
     - in principle, we can propose scholarly commons like: 
+
       -- authors of research paper have rights to know about usage of his/her papers, including who/when used/cited it, what part of the paper was used, for what purposes;
+
       -- authors have rights to publicly react on using their papers, etc.
