@@ -61,6 +61,7 @@ a) we have to go to an agreement on
   - how different system can organise their output data to present it for consumers as a common dataset;
 
 b) we have to go to better understanding of how our work is related with the research community initiatives like scholarly commons 
+
     - in principle, we can propose scholarly commons like: 
-      -- authors of research paper have rights to know about usage of his/her papers, including who/when used/cited it, what part of the paper was used, for what purposes, 
+      -- authors of research paper have rights to know about usage of his/her papers, including who/when used/cited it, what part of the paper was used, for what purposes;
       -- authors have rights to publicly react on using their papers, etc.
