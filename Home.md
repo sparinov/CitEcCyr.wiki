@@ -4,17 +4,17 @@ AIMS AND A CONCEPT
 
 The CitEcCyr project has to run: a) a public service to process available research papers to build/update open citation linkages dataset; and b) a pilot version of open scholarly infrastructure, which has following more or less innovative/original features for a field of the citation data processing:
 
-1. Open distributed architecture. We provide a concept, open source software and an initial core infrastructure for interoperable systems, which are processing citation linkages from research papers.
+1) Open distributed architecture. We provide a concept, open source software and an initial core infrastructure for interoperable systems, which are processing citation linkages from research papers.
 
 Two nodes of this infrastructure - CitEc and CitEcCyr - are distributed by a specialisation on processing papers in specific languages (Romano-Germanic and Russian languages). Other languages (Chinese, Japanese, Arabic, etc.) can be added by the same way. Other types of specialisation also can exist among nodes of this infrastructure.
 
-2. Transparency. We will allow publishers, authors and readers of papers to see for each paper how their citation linkages are created by our system and to trace why some papers' references are not processed/counted as citation linkages.
+2) Transparency. We will allow publishers, authors and readers of papers to see for each paper how their citation linkages are created by our system and to trace why some papers' references are not processed/counted as citation linkages.
 
-3. Better presentation of citation linkages. We will count a number of mentions for each reference in a paper and present these as semantic linkages. We will store the "text coordinates" of each reference mention and its left/right context in a paper. Readers of papers will see each mention as an open annotation object directing to the cited paper with ability to make comments on it or to enrich this citation by linking with a text fragment from the cited paper, etc.
+3) Better presentation of citation linkages. We will count a number of mentions for each reference in a paper and present these as semantic linkages. We will store the "text coordinates" of each reference mention and its left/right context in a paper. Readers of papers will see each mention as an open annotation object directing to the cited paper with ability to make comments on it or to enrich this citation by linking with a text fragment from the cited paper, etc.
 
-4. Enrichment. We will provide tools for authors of papers to enter additional data to correct errors while processing citations from their papers. We will provide a tool for authors to enrich their citation linkages, e.g. by qualitative characteristics of their motivation for citing papers of other authors, etc.
+4) Enrichment. We will provide tools for authors of papers to enter additional data to correct errors while processing citations from their papers. We will provide a tool for authors to enrich their citation linkages, e.g. by qualitative characteristics of their motivation for citing papers of other authors, etc.
 
-5. Public control. Readers of papers will see how authors used enrichment facilities to increase their number of citations.
+5) Public control. Readers of papers will see how authors used enrichment facilities to increase their number of citations.
 Public will be able to react on wrong authors behaviour.
 
 2. BACKGROUND
