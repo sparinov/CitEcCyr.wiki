@@ -45,3 +45,22 @@ More detailed diagram of main stages of data processing and related workflows of
 The CitEcCyr system (column «B» at Fig. 2) is interacting with the CitEc system (column «C» at Fig. 2) and also with some number of services of common research information space (column «A» at Fig.2). 
 
 ![Figure 2. Work flow diagram](https://github.com/sparinov/CitEcCyr/blob/master/CitEcCyr-diagram-eng.png)
+
+##5. CHALLENGES
+
+Since we intend to create a fragment of open scholarly infrastructure we recognise some challenges for collaboration with similar project/systems:
+
+a) we have to go to an agreement on
+
+   - how different systems of processing citation data coordinate their input flow of research papers 
+     -- how to exclude duplication between them in processing of research papers, 
+     -- how to control and manage a covering of all available research papers, etc.;
+
+  - how new systems can join this infrastructure and how they can specialise;
+
+  - how different system can organise their output data to present it for consumers as a common dataset;
+
+b) we have to go to better understanding of how our work is related with the research community initiatives like scholarly commons 
+    - in principle, we can propose scholarly commons like: 
+      -- authors of research paper have rights to know about usage of his/her papers, including who/when used/cited it, what part of the paper was used, for what purposes, 
+      -- authors have rights to publicly react on using their papers, etc.
