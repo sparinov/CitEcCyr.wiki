@@ -52,15 +52,15 @@ Since we intend to create a fragment of open scholarly infrastructure we recogni
 
 a) we have to go to an agreement on
 
-   - how different systems of processing citation data coordinate their input flow of research papers 
+    + how different systems of processing citation data coordinate their input flow of research papers 
 
-     -- how to exclude duplication between them in processing of research papers;
+    -- how to exclude duplication between them in processing of research papers;
 
-     -- how to control and manage a covering of all available research papers, etc.;
+    -- how to control and manage a covering of all available research papers, etc.;
 
-  - how new systems can join this infrastructure and how they can specialise;
+    + how new systems can join this infrastructure and how they can specialise;
 
-  - how different system can organise their output data to present it for consumers as a common dataset;
+    + how different system can organise their output data to present it for consumers as a common dataset;
 
 b) we have to go to better understanding of how our work is related with the research community initiatives like scholarly commons 
 
