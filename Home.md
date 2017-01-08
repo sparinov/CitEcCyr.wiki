@@ -2,6 +2,8 @@
 
 CitEcCyr system creates citation relationships by processing Russian language research papers from common research information space provided by RePEc and Socionet infrastructures.
 
+As a background we are using already available data and services provided by RePEc (http://repec.org/, collecting papers metadata), CitEc (http://citec.repec.org/, creating citation linkages dataset for papers from RePEc and its visualisation), RePEc Author Service (https://authors.repec.org/, authors credentials and relations with their papers) and some services at Sociorepec (https://sociorepec.org/) and Socionet (https://socionet.ru/).
+
 CitEcCyr system is using the CitEc architecture as a prototype and also some its software modules. However, CitEc cannot process papers in Russian language. 
 
 Common research information space (ComRIS) is defined as: 
