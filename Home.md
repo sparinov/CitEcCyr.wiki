@@ -15,6 +15,8 @@ It means the CitEcCyr system is configured to work with RePEc model of papers’
 
 2	DIAGRAM OF THE SYSTEM WORKFLOW AND INTERACTIONS WITH EXTERNAL SYSTEMS
 
+![Data flow diagram](https://github.com/sparinov/CitEcCyr/blob/master/CitEcCyr-flow-diagram-JMB-2016.png)
+
 A diagram of main stages of data processing and related workflows of the CitEcCyr system presented on Fig. 1.
 
 The CitEcCyr system (column «B» at Fig. 1) is interacting with the CitEc system (column «C» at Fig. 1) and also with some number of services of common research information space (column «A» at Fig.1). 
