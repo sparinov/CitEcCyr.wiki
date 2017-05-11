@@ -1,6 +1,6 @@
 #AIMS AND A CONCEPT
 
-##1. ABOUT THE PROJECT
+## 1. ABOUT THE PROJECT
 
 The CitEcCyr project has to run: a) a public service to process available research papers to build/update open citation linkages dataset; and b) a pilot version of open scholarly infrastructure, which has following more or less innovative/original features for a field of the citation data processing:
 
@@ -17,13 +17,13 @@ Two nodes of this infrastructure - CitEc and CitEcCyr - are distributed by a spe
 5) Public control. Readers of papers will see how authors used enrichment facilities to increase their number of citations.
 Public will be able to react on wrong authors behaviour.
 
-##2. BACKGROUND
+## 2. BACKGROUND
 
 As a background we are using already available data and services provided by RePEc (http://repec.org/, collecting papers metadata), CitEc (http://citec.repec.org/, creating citation linkages dataset for papers from RePEc and its visualisation), RePEc Author Service (https://authors.repec.org/, authors credentials and relations with their papers) and some services at Sociorepec (https://sociorepec.org/) and Socionet (https://socionet.ru/).
 
 CitEcCyr system is using the CitEc architecture as a prototype and also some its software modules. However, CitEc cannot process papers in Russian language. 
 
-##3. COMMON RESEARCH INFORMATION SPACE
+## 3. COMMON RESEARCH INFORMATION SPACE
 
 Common research information space (ComRIS) is defined as: 
 
@@ -34,21 +34,21 @@ RePEc and Socionet model to collect metadata works as ComRIS. So below we unders
 
 It means the CitEcCyr system is configured to work with RePEc model of papers’ ID (Socionet uses the same model) and with its format of metadata called ReDIF.
 
-##4. HOW THE SYSTEM SHOULD WORK
+## 4. HOW THE SYSTEM SHOULD WORK
 
 CitEcCyr system creates citation relationships by processing Russian language research papers from common research information space provided by RePEc and Socionet services. Figure 1 presents general data flows of such papers' processing process. 
 
-###Figure 1. Data flow diagram
+### Figure 1. Data flow diagram
 ![Figure 1. Data flow diagram](https://github.com/sparinov/CitEcCyr/blob/master/CitEcCyr-flow-diagram-JMB-2016.png)
 
 More detailed diagram of main stages of data processing and related workflows of the CitEcCyr system is presented on Fig. 2.
 
 The CitEcCyr system (column «B» at Fig. 2) is interacting with the CitEc system (column «C» at Fig. 2) and also with some number of services of common research information space (column «A» at Fig.2). 
 
-###Figure 2. Work flow diagram
+### Figure 2. Work flow diagram
 ![Figure 2. Work flow diagram](https://github.com/sparinov/CitEcCyr/blob/master/CitEcCyr-diagram-eng.png)
 
-##5. CHALLENGES
+## 5. CHALLENGES
 
 Since we intend to create a fragment of open scholarly infrastructure we recognise some challenges for collaboration with similar project/systems:
 
